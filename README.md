@@ -1,4 +1,4 @@
-# pdm_group_project - PDM Group 3 repository
+# Hierarchical Quadrotor Planning and Decision-Making
 
 This repository contains all the code used for group 3's final project for Planning and Decision Making (RO47005) course. While most of the code is developed by us, we have a significant amount of the original `gym-pybullet-drones` repository, used for simulation and for environment tools. 
 
@@ -9,8 +9,8 @@ This repository contains all the code used for group 3's final project for Plann
 Tested on Intel x64/Ubuntu 22.04
 
 ```sh
-git clone https://github.com/utiasDSL/gym-pybullet-drones.git
-cd pdm_group_project/
+git clone https://github.com/p-sarikas/quadrotor-planning-and-decision-making.git
+cd quadrotor-planning-and-decision-making/
 
 conda create -n drones python=3.10
 conda activate drones
